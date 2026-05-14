@@ -1,0 +1,10 @@
+public class T4_count_vowels_000246_A {
+    public static int contaVogais(String s) {
+        int c = 0;
+        for (int i = 0; i < s.length(); i++) {
+            char ch = Character.toLowerCase(s.charAt(i));
+            if (ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u') c++;
+        }
+        return c;
+    }
+}
